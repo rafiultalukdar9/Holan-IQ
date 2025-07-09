@@ -1,0 +1,1035 @@
+/*
+====================================
+Medium Screen - Others
+====================================
+*/
+@media screen and (min-width: 1200px) and (max-width: 1400px) {
+  .header-section .menu-items ul li a {
+    padding: 0 10px;
+  }
+  .header-section .menu-btn a:nth-child(2) {
+    padding: 9px 22px;
+    margin: 0 15px;
+  }
+  .header-section .menu-btn a:nth-child(3) {
+    padding: 9px 22px;
+  }
+  .header-section .header-content {
+    padding: 120px 0 170px 0;
+  }
+  .header-section .header-content h2 {
+    font-size: 60px;
+  }
+  .macro-section {
+    padding: 95px 0;
+  }
+  .macro-section .macro-items {
+    padding-top: 85px;
+  }
+  .trusted-section {
+    padding: 95px 0;
+  }
+  .collection-section {
+    padding: 95px 0;
+  }
+  .collection-section .collection-items {
+    padding-top: 85px;
+  }
+  .counter-section .counter-items h2 {
+    font-size: 65px;
+  }
+  .better-section .better-items img {
+    max-width: 95%;
+  }
+  .values-section {
+    padding: 55px 0 60px 0;
+  }
+  .values-section .values-slider-items {
+    padding: 48px 0 55px 20px;
+  }
+  .values-section .values-slider-items i {
+    font-size: 55px;
+  }
+  .values-section .values-slider-items p {
+    font-size: 15px;
+  }
+  .accordion-section {
+    padding: 45px 0;
+  }
+  .accordion-section .accordion-items {
+    padding-top: 55px;
+  }
+  .accordion-section .accordion-items-right {
+    padding-top: 30px;
+  }
+  .skill-progressbar-items .card .text {
+    font-size: 22px;
+  }
+  .insight-section .insight-items-btn a {
+    font-size: 15px;
+    margin: 0 9px 10px 0;
+  }
+}
+/*
+====================================
+Medium Screen - Others
+====================================
+*/
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+  .header-section .menu-items ul li a {
+    padding: 0 6px;
+    font-size: 17px;
+  }
+  .header-section .menu-btn a:nth-child(2) {
+    padding: 8px 18px;
+    margin: 0 11px;
+    font-size: 17px;
+  }
+  .header-section .menu-btn a:nth-child(3) {
+    padding: 8px 18px;
+    font-size: 17px;
+  }
+  .header-section .menu-logo {
+    align-items: center;
+    display: flex;
+  }
+  .header-section .menu-logo img {
+    max-width: 85%;
+  }
+  .header-section .header-content {
+    padding: 120px 0 170px 0;
+  }
+  .header-section .header-content h2 {
+    font-size: 57px;
+  }
+  .header-content .header-content-btn {
+    padding-top: 32px;
+  }
+  .macro-section {
+    padding: 90px 0;
+  }
+  .macro-section .macro-items {
+    padding-top: 75px;
+  }
+  .macro-section .macro-items h2 {
+    font-size: 44px;
+  }
+  .macro-section .macro-items a {
+    margin-top: 32px;
+  }
+  .macro-section .macro-items img {
+    max-width: 95%;
+  }
+  .trusted-section {
+    padding: 90px 0;
+  }
+  .trusted-section .trusted-content h2 {
+    font-size: 50px;
+  }
+  .trusted-section .trusted-content p {
+    padding-top: 12px;
+  }
+  .trusted-section .trusted-section-slider {
+    padding-top: 50px;
+  }
+  .collection-section {
+    padding: 90px 0;
+  }
+  .collection-section .collection-items {
+    padding-top: 75px;
+  }
+  .collection-section .collection-items h2 {
+    font-size: 44px;
+  }
+  .collection-section .collection-items a {
+    margin-top: 32px;
+  }
+  .collection-section .collection-items img {
+    max-width: 95%;
+  }
+  .counter-section .counter {
+    padding: 45px 0;
+  }
+  .counter-section .counter-items a {
+    font-size: 30px;
+    height: 65px;
+    width: 65px;
+    line-height: 65px;
+  }
+  .counter-section .counter-items h2 {
+    padding-top: 15px;
+    font-size: 62px;
+  }
+  .counter-section .counter-items p {
+    padding-top: 5px;
+    font-size: 18px;
+  }
+  .better-section .better-items img {
+    max-width: 95%;
+  }
+  .better-section .better-items-cnt {
+    top: 28px;
+    left: 28px;
+  }
+  .better-section .better-items-cnt h4 {
+    font-size: 35px;
+  }
+  .better-section .better-items-cnt a {
+    margin-top: 35px !important;
+    font-size: 16px;
+  }
+  .values-section {
+    padding: 35px 0 65px 0;
+  }
+  .values-section .values-content p {
+    font-size: 15px;
+  }
+  .values-section .values-section-slider {
+    padding-top: 55px;
+  }
+  .values-section .values-slider-items i {
+    font-size: 55px;
+  }
+  .accordion-section {
+    padding: 25px 0;
+  }
+  .accordion-section .accordion-items {
+    padding-top: 50px;
+  }
+  .accordion-section .accordion-items-left img {
+    max-width: 95%;
+  }
+  .accordion-section .set {
+    margin: 10px 0;
+  }
+  .accordion-section .accordion-items-right {
+    padding-top: 28px;
+  }
+  .accordion-section .set > a {
+    padding: 15px 15px;
+    font-size: 22px;
+  }
+  .skill-section .skill-progressbar-items {
+    padding-top: 55px;
+  }
+  .skill-progressbar-items .card .text {
+    font-size: 22px;
+  }
+  .insight-section .insight-items-btn a {
+    font-size: 15px;
+    margin: 0 9px 10px 0;
+  }
+  .insight-section .insight-section-items {
+    min-height: 612px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .sign-up-section {
+    padding: 55px 0;
+  }
+  .sign-up-section .sign-up-area h2 {
+    font-size: 48px;
+  }
+  .footer-section {
+    padding: 95px 0 70px 0;
+  }
+  .footer-section .footer-items {
+    padding-top: 55px;
+  }
+}
+/*
+====================================
+Small Screen - Tablate
+====================================
+*/
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .header-section .header-content {
+    padding: 110px 0 130px 0;
+  }
+  .header-section .header-content h2 {
+    font-size: 48px;
+  }
+  .header-section .header-content p {
+    padding-top: 16px;
+  }
+  .header-content .header-content-btn {
+    padding-top: 28px;
+  }
+  .macro-section {
+    padding: 85px 0;
+  }
+  .macro-section .macro-content h2 {
+    font-size: 48px;
+  }
+  .macro-section .macro-items {
+    padding-top: 70px;
+  }
+  .macro-section .macro-items h2 {
+    font-size: 40px;
+  }
+  .macro-section .macro-items p {
+    padding-top: 5px;
+  }
+  .macro-section .macro-items a {
+    margin-top: 18px;
+    font-size: 17px;
+    padding: 9px 28px;
+  }
+  .macro-section .macro-items img {
+    max-width: 95%;
+  }
+  .trusted-section {
+    padding: 85px 0;
+  }
+  .trusted-section .trusted-content h2 {
+    font-size: 48px;
+  }
+  .trusted-section .trusted-content p {
+    padding-top: 12px;
+  }
+  .trusted-section .trusted-section-slider {
+    padding-top: 42px;
+  }
+  .collection-section {
+    padding: 85px 0;
+  }
+  .collection-section .collection-content h2 {
+    font-size: 48px;
+  }
+  .collection-section .collection-items {
+    padding-top: 70px;
+  }
+  .collection-section .collection-items h2 {
+    font-size: 38px;
+  }
+  .collection-section .collection-items p {
+    padding-top: 5px;
+    font-size: 15px;
+  }
+  .collection-section .collection-items a {
+    margin-top: 18px;
+    font-size: 17px;
+    padding: 9px 28px;
+  }
+  .collection-section .collection-items img {
+    max-width: 95%;
+  }
+  .counter-section .counter {
+    padding: 42px 0;
+  }
+  .counter-section .counter-items a {
+    font-size: 28px;
+    height: 62px;
+    width: 62px;
+    line-height: 62px;
+  }
+  .counter-section .counter-items h2 {
+    padding-top: 15px;
+    font-size: 52px;
+  }
+  .counter-section .counter-items p {
+    padding-top: 5px;
+    font-size: 18px;
+  }
+  .better-section {
+    padding: 70px 0;
+  }
+  .better-section .better-content h2 {
+    font-size: 48px;
+  }
+  .better-section .better-content p {
+    padding-top: 12px;
+    font-size: 14px;
+  }
+  .better-section .better-items {
+    margin-top: 45px;
+  }
+  .better-section .better-items img {
+    max-width: 95%;
+  }
+  .better-section .better-items-cnt {
+    top: 25px;
+    left: 20px;
+  }
+  .better-section .better-items-cnt h4 {
+    font-size: 26px;
+  }
+  .better-section .better-items-cnt a {
+    margin-top: 20px !important;
+    font-size: 15px;
+    padding: 8px 22px;
+  }
+  .values-section {
+    padding: 35px 0 65px 0;
+  }
+  .values-section .values-content h2 {
+    font-size: 48px;
+  }
+  .values-section .values-content p {
+    padding-top: 10px;
+    font-size: 15px;
+  }
+  .values-section .values-section-slider {
+    padding-top: 55px;
+  }
+  .values-section .values-slider-items i {
+    font-size: 55px;
+  }
+
+  .accordion-section {
+    padding: 20px 0 35px 0;
+  }
+  .accordion-section .accordion-content h2 {
+    font-size: 48px;
+  }
+  .accordion-section .accordion-content p {
+    padding-top: 10px;
+    font-size: 15px;
+  }
+  .accordion-section .accordion-items {
+    padding-top: 38px;
+  }
+  .accordion-section .accordion-items-left img {
+    max-width: 95%;
+  }
+  .accordion-section .set {
+    margin: 10px 0;
+  }
+  .accordion-section .accordion-items-right {
+    padding-top: 28px;
+  }
+  .accordion-section .set > a {
+    padding: 12px 10px;
+    font-size: 18px;
+  }
+  .accordion-section .set > a i {
+    margin-top: 5px;
+    font-size: 16px;
+  }
+  .accordion-section .content p {
+    font-size: 15px;
+    padding: 5px 10px;
+  }
+  .skill-section {
+    padding: 45px 0;
+  }
+  .skill-section .skill-section-cnt h2 {
+    font-size: 48px;
+  }
+  .skill-section .skill-section-cnt p {
+    padding-top: 12px;
+    font-size: 15px;
+  }
+  .skill-section .skill-progressbar-items {
+    padding-top: 42px;
+  }
+  .skill-progressbar-items .card .text {
+    font-size: 21px;
+  }
+  .insight-section {
+    padding: 55px 0 50px 0;
+  }
+  .insight-section .insight-content h2 {
+    font-size: 48px;
+  }
+  .insight-section .insight-section-items {
+    margin-top: 48px;
+  }
+  .insight-section .insight-items-one {
+    margin-right: 20px;
+  }
+  .insight-section .insight-items-tow {
+    margin-right: 20px;
+  }
+  .insight-section .insight-items-three {
+    margin-right: 20px;
+    margin-left: 0;
+  }
+  .sign-up-section {
+    padding: 55px 0;
+  }
+  .sign-up-section .sign-up-area {
+    padding: 60px 0;
+  }
+  .sign-up-section .sign-up-area h2 {
+    font-size: 48px;
+  }
+  .sign-up-section .sign-up-input {
+    margin-top: -10px !important;
+  }
+  .footer-section {
+    padding: 95px 0 70px 0;
+  }
+  .footer-section .footer-items {
+    padding-top: 55px;
+  }
+}
+/*
+====================================
+Xtra Small Screen - Small Mobile
+====================================
+*/
+@media screen and (min-width: 576px) and (max-width: 767px) {
+  .header-section .header-content {
+    padding: 90px 0 120px 0;
+  }
+  .header-section .header-content h2 {
+    font-size: 38px;
+  }
+  .header-section .header-content p {
+    padding-top: 12px;
+  }
+  .header-content .header-content-btn {
+    padding-top: 28px;
+  }
+  .header-content .header-content-btn a:first-child {
+    padding: 9px 28px;
+  }
+  .header-content .header-content-btn a:nth-child(2) {
+    padding: 9px 28px;
+  }
+  .macro-section {
+    padding: 70px 0;
+  }
+  .macro-section .macro-content h2 {
+    font-size: 38px;
+  }
+  .macro-section .macro-content p {
+    padding-top: 12px;
+    font-size: 15px;
+  }
+  .macro-section .macro-items {
+    padding-top: 45px;
+    text-align: start !important;
+  }
+  .macro-section .macro-items h2 {
+    font-size: 32px;
+  }
+  .macro-section .macro-items p {
+    padding-top: 5px;
+  }
+  .macro-section .macro-items a {
+    margin-top: 15px;
+    font-size: 17px;
+    padding: 9px 25px;
+  }
+  .macro-section .macro-items img {
+    max-width: 100%;
+  }
+  .trusted-section {
+    padding: 70px 0;
+  }
+  .trusted-section .trusted-content h2 {
+    font-size: 38px;
+  }
+  .trusted-section .trusted-content p {
+    padding-top: 8px;
+    font-size: 14px;
+  }
+  .trusted-section .trusted-section-slider {
+    padding-top: 35px;
+  }
+  .collection-section {
+    padding: 70px 0;
+  }
+  .collection-section .collection-content h2 {
+    font-size: 38px;
+  }
+  .collection-section .collection-content p {
+    padding-top: 12px;
+    font-size: 15px;
+  }
+  .collection-section .collection-items {
+    padding-top: 45px;
+    text-align: start !important;
+  }
+  .collection-section .collection-items h2 {
+    font-size: 32px;
+  }
+  .collection-section .collection-items p {
+    padding-top: 5px;
+  }
+  .collection-section .collection-items a {
+    margin-top: 15px;
+    font-size: 17px;
+    padding: 9px 25px;
+  }
+  .collection-section .collection-items img {
+    max-width: 100%;
+  }
+  .counter-section {
+    padding: 35px 0;
+  }
+  .counter-section .counter {
+    padding: 20px 0;
+  }
+  .counter-section .counter-items a {
+    font-size: 23px;
+    height: 52px;
+    width: 52px;
+    line-height: 52px;
+  }
+  .counter-section .counter-items h2 {
+    padding-top: 12px;
+    font-size: 48px;
+  }
+  .counter-section .counter-items p {
+    padding-top: 0;
+    font-size: 16px;
+  }
+  .better-section {
+    padding: 65px 0;
+  }
+  .better-section .better-content h2 {
+    font-size: 38px;
+  }
+  .better-section .better-content p {
+    padding-top: 5px;
+  }
+  .better-section .better-items-cnt {
+    top: 42px;
+    left: 36px;
+  }
+  .better-section .better-items-cnt h4 {
+    font-size: 32px;
+  }
+  .better-section .better-items-cnt a {
+    margin-top: 28px !important;
+    font-size: 16px;
+    padding: 9px 25px;
+  }
+  .values-section {
+    padding: 35px 0 35px 0;
+  }
+  .values-section .values-content h2 {
+    font-size: 38px;
+  }
+  .values-section .values-content p {
+    padding-top: 7px;
+    font-size: 14px;
+  }
+  .values-section .values-section-slider {
+    padding-top: 38px;
+  }
+  .values-section .values-slider-items {
+    padding: 42px 0 48px 18px;
+  }
+  .values-section .values-slider-items i {
+    font-size: 48px;
+  }
+  .values-section .values-slider-items h4 {
+    padding-top: 15px;
+    font-size: 22px;
+  }
+  .values-section .values-slider-items p {
+    font-size: 14px;
+    padding-top: 12px;
+  }
+  .accordion-section {
+    padding: 20px 0 30px 0;
+  }
+  .accordion-section .accordion-content h2 {
+    font-size: 38px;
+  }
+  .accordion-section .accordion-content p {
+    padding-top: 10px;
+    font-size: 15px;
+  }
+  .accordion-section .accordion-items {
+    padding-top: 45px;
+  }
+  .accordion-section .accordion-items-left img {
+    max-width: 95%;
+  }
+  .accordion-section .set {
+    margin: 10px 0;
+  }
+  .accordion-section .accordion-items-right {
+    padding-top: 35px;
+  }
+  .accordion-section .set > a {
+    padding: 15px 15px;
+    font-size: 20px;
+  }
+  .accordion-section .set > a i {
+    margin-top: 7px;
+    font-size: 18px;
+  }
+  .accordion-section .content p {
+    font-size: 18px;
+    padding: 7px 12px;
+  }
+  .skill-section {
+    padding: 55px 0;
+  }
+  .skill-section .skill-section-cnt h2 {
+    font-size: 38px;
+  }
+  .skill-section .skill-section-cnt p {
+    padding-top: 12px;
+    font-size: 15px;
+  }
+  .skill-progressbar-items .card .text {
+    font-size: 22px;
+    padding-top: 15px;
+  }
+  .insight-section .insight-items-one {
+    margin-right: 0;
+  }
+  .insight-section .insight-items-tow {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .insight-section .insight-items-three {
+    margin-left: 0;
+  }
+  .insight-section {
+    padding: 50px 0 45px 0;
+  }
+  .insight-section .insight-content h2 {
+    font-size: 38px;
+  }
+  .insight-section .insight-content p {
+    padding-top: 12px;
+    font-size: 15px;
+  }
+  .insight-section .insight-section-items {
+    margin-top: 45px;
+  }
+  .insight-section .insight-section-items h6 {
+    font-size: 19px;
+  }
+  .insight-section .insight-bottom-btn a {
+    font-size: 15px;
+    padding: 9px 22px;
+  }
+  .sign-up-section {
+    padding: 55px 0;
+  }
+  .sign-up-section .sign-up-area {
+    padding: 50px 0;
+  }
+  .sign-up-section .sign-up-area h2 {
+    font-size: 38px;
+  }
+  .sign-up-section .sign-up-input {
+    margin-top: -20px !important;
+    width: 80%;
+  }
+  .footer-section {
+    padding: 95px 0 70px 0;
+  }
+  .footer-section .footer-items {
+    padding-top: 55px;
+  }
+}
+/*
+====================================
+Xtra Small Screen - Small Mobile
+====================================
+*/
+@media screen and (max-width: 575px) {
+  .header-section .header-content {
+    padding: 70px 0 110px 0;
+  }
+  .header-section .header-content h2 {
+    font-size: 32px;
+  }
+  .header-section .header-content p {
+    padding-top: 12px;
+    font-size: 15px;
+  }
+  .header-content .header-content-btn {
+    padding-top: 28px;
+  }
+  .header-content .header-content-btn a:first-child {
+    padding: 8px 22px;
+    font-size: 16px;
+  }
+  .header-content .header-content-btn a:nth-child(2) {
+    padding: 8px 19px;
+    font-size: 16px;
+    margin-left: 7px;
+  }
+  .macro-section {
+    padding: 45px 0;
+  }
+  .macro-section .macro-content h2 {
+    font-size: 32px;
+  }
+  .macro-section .macro-content p {
+    padding-top: 7px;
+    font-size: 14px;
+  }
+  .macro-section .macro-items {
+    padding-top: 37px;
+    text-align: start !important;
+  }
+  .macro-section .macro-items h2 {
+    font-size: 24px;
+  }
+  .macro-section .macro-items p {
+    padding-top: 5px;
+    font-size: 15px;
+  }
+  .macro-section .macro-items a {
+    margin-top: 12px;
+    font-size: 15px;
+    padding: 8px 22px;
+  }
+  .macro-section .macro-items img {
+    max-width: 100%;
+  }
+  .trusted-section {
+    padding: 45px 0;
+  }
+  .trusted-section .trusted-content h2 {
+    font-size: 30px;
+  }
+  .trusted-section .trusted-content p {
+    padding-top: 5px;
+    font-size: 14px;
+  }
+  .trusted-section .trusted-section-slider {
+    padding-top: 22px;
+  }
+  .collection-section {
+    padding: 45px 0;
+  }
+  .collection-section .collection-content h2 {
+    font-size: 32px;
+  }
+  .collection-section .collection-content p {
+    padding-top: 7px;
+    font-size: 14px;
+  }
+  .collection-section .collection-items {
+    padding-top: 37px;
+    text-align: start !important;
+  }
+  .collection-section .collection-items h2 {
+    font-size: 24px;
+  }
+  .collection-section .collection-items p {
+    padding-top: 5px;
+    font-size: 15px;
+  }
+  .collection-section .collection-items a {
+    margin-top: 12px;
+    font-size: 15px;
+    padding: 8px 22px;
+  }
+  .collection-section .collection-items img {
+    max-width: 100%;
+  }
+  .counter-section {
+    padding: 35px 0;
+  }
+  .counter-section .counter {
+    padding: 18px 0;
+  }
+  .counter-section .counter-items a {
+    font-size: 22px;
+    height: 48px;
+    width: 48px;
+    line-height: 48px;
+  }
+  .counter-section .counter-items h2 {
+    padding-top: 12px;
+    font-size: 35px;
+  }
+  .counter-section .counter-items p {
+    padding-top: 0;
+    font-size: 16px;
+  }
+  .better-section {
+    padding: 45px 0;
+  }
+  .better-section .better-content h2 {
+    font-size: 32px;
+  }
+  .better-section .better-content p {
+    padding-top: 5px;
+  }
+  .better-section .better-items {
+    margin-top: 35px;
+  }
+  .better-section .better-items-cnt {
+    top: 38px;
+    left: 25px;
+  }
+  .better-section .better-items-cnt h4 {
+    padding-top: 7px;
+    font-size: 25px;
+  }
+  .better-section .better-items-cnt a {
+    margin-top: 25px !important;
+    font-size: 15px;
+    padding: 8px 20px;
+  }
+  .values-section {
+    padding: 25px 0 30px 0;
+  }
+  .values-section .values-content h2 {
+    font-size: 32px;
+  }
+  .values-section .values-content p {
+    padding-top: 5px;
+    font-size: 14px;
+  }
+  .values-section .values-section-slider {
+    padding-top: 38px;
+  }
+  .values-section .values-slider-items {
+    padding: 42px 0 48px 32px;
+  }
+  .values-section .values-slider-items i {
+    font-size: 42px;
+  }
+  .values-section .values-slider-items h4 {
+    padding-top: 15px;
+    font-size: 20px;
+  }
+  .values-section .values-slider-items p {
+    font-size: 14px;
+    padding-top: 12px;
+  }
+  .accordion-section {
+    padding: 20px 0 30px 0;
+  }
+  .accordion-section .accordion-content h2 {
+    font-size: 32px;
+  }
+  .accordion-section .accordion-content p {
+    padding-top: 10px;
+    font-size: 14px;
+  }
+  .accordion-section .accordion-items {
+    padding-top: 38px;
+  }
+  .accordion-section .accordion-items-left img {
+    max-width: 95%;
+  }
+  .accordion-section .set {
+    margin: 10px 0;
+  }
+  .accordion-section .accordion-items-right {
+    padding-top: 28px;
+  }
+  .accordion-section .set > a {
+    padding: 12px 10px;
+    font-size: 18px;
+  }
+  .accordion-section .set > a i {
+    margin-top: 5px;
+    font-size: 16px;
+  }
+  .accordion-section .content p {
+    font-size: 16px;
+    padding: 5px 10px;
+  }
+  .skill-section {
+    padding: 55px 0;
+  }
+  .skill-section .skill-section-cnt h2 {
+    font-size: 32px;
+  }
+  .skill-section .skill-section-cnt p {
+    padding-top: 12px;
+    font-size: 15px;
+  }
+  .skill-section .skill-progressbar-items {
+    padding-top: 32px;
+  }
+  .skill-progressbar-items .card .text {
+    font-size: 20px;
+    padding-top: 15px;
+  }
+  .insight-section .insight-items-one {
+    margin-right: 0;
+  }
+  .insight-section .insight-items-tow {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .insight-section .insight-items-three {
+    margin-left: 0;
+  }
+  .insight-section {
+    padding: 35px 0 30px 0;
+  }
+  .insight-section .insight-content h2 {
+    font-size: 32px;
+  }
+  .insight-section .insight-content p {
+    padding-top: 8px;
+    font-size: 15px;
+  }
+  .insight-section .insight-section-items {
+    margin-top: 32px;
+  }
+  .insight-section .insight-section-items h6 {
+    font-size: 18px;
+    padding-top: 8px;
+  }
+  .insight-section .insight-section-items span {
+    font-size: 14px;
+  }
+  .insight-section .insight-items-btn a {
+    font-size: 14px;
+    padding: 9px 10px;
+  }
+  .insight-section .insight-bottom-btn a {
+    font-size: 15px;
+    padding: 8px 20px;
+    margin-top: 15px;
+  }
+  .sign-up-section .sign-up-input {
+    margin: 0 15px;
+    width: 85%;
+    margin-top: -30px !important;
+  }
+  .sign-up-section .sign-up-input a {
+    position: static;
+  }
+  .sign-up-section .sign-up-input a {
+    margin-top: 15px;
+    font-size: 16px;
+    padding: 12px 25px;
+  }
+  .sign-up-section .sign-up-input input {
+    padding: 12px 25px;
+  }
+  .sign-up-section .sign-up-input input::placeholder {
+    font-size: 14px;
+  }
+  .sign-up-section .sign-up-area h2 {
+    font-size: 32px;
+  }
+  .sign-up-section .sign-up-area {
+    border-radius: 12px;
+    padding: 40px 0;
+  }
+  .sign-up-section .sign-up-area p {
+    padding-top: 10px;
+  }
+  .sign-up-section {
+    padding: 50px 0;
+  }
+  .footer-section {
+    padding: 75px 0 55px 0;
+  }
+  .footer-section .footer-items {
+    padding-top: 38px;
+  }
+  .footer-section .footer-items ul {
+    padding-top: 10px;
+  }
+  .footer-bottom .footer-text p {
+    font-size: 16px;
+  }
+  .footer-bottom {
+    padding: 22px;
+  }
+}
