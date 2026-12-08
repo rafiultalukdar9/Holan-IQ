@@ -34,9 +34,9 @@ export function Footer() {
       </div>
       <div className="border-t border-divider bg-body p-[26px]">
         <Container>
-          <Reveal>
+          {/* <Reveal> */}
             <p className="text-center text-lg font-normal text-silver">copyright © 2024 Holan IQ</p>
-          </Reveal>
+          {/* </Reveal> */}
         </Container>
       </div>
     </footer>
